@@ -2,6 +2,7 @@
 
 # DOMAIN-SUFFIX 域名后缀
 DOMAIN-SUFFIX,toss.im
+DOMAIN-SUFFIX,visa.go.kr
 
 # DOMAIN 域名精确等于
 #DOMAIN,client.messaging.adobe.com
