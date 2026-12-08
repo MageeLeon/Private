@@ -1,7 +1,7 @@
 # 国家-韩国补充列表
 
 # DOMAIN-SUFFIX 域名后缀
-#DOMAIN-SUFFIX,n26.com
+DOMAIN-SUFFIX,toss.im
 
 # DOMAIN 域名精确等于
 #DOMAIN,client.messaging.adobe.com
