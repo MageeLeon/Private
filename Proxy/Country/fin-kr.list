@@ -7,7 +7,7 @@ DOMAIN-SUFFIX,toss.im
 #DOMAIN,client.messaging.adobe.com
 
 # DOMAIN-KEYWORD 域名包含关键字
-#DOMAIN-KEYWORD,baidu
+DOMAIN-KEYWORD,toss
 
 # DOMAIN-WILDCARD 通配符匹配
 #DOMAIN-WILDCARD,login-*.psu.edu
